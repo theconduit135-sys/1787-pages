@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join 1787 Wealth Academy — Free</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)
+    }(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1951702878712567');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1951702878712567&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0A0A1A;
+      color: #FFFFFF;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    .card {
+      background: #1A2744;
+      border: 1px solid rgba(201,168,76,0.3);
+      border-radius: 4px;
+      padding: 48px 40px;
+      width: 100%;
+      max-width: 480px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid #C9A84C;
+      color: #C9A84C;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 2px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    h1 em {
+      color: #C9A84C;
+      font-style: normal;
+    }
+
+    .sub {
+      font-size: 14px;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.6;
+      margin-bottom: 36px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 6px;
+    }
+
+    input {
+      width: 100%;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 3px;
+      padding: 13px 16px;
+      font-size: 15px;
+      color: #FFFFFF;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input::placeholder { color: rgba(255,255,255,0.25); }
+
+    input:focus {
+      border-color: #C9A84C;
+      background: rgba(201,168,76,0.05);
+    }
+
+    .btn {
+      width: 100%;
+      background: #C9A84C;
+      color: #0A0A1A;
+      border: none;
+      border-radius: 3px;
+      padding: 16px;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: opacity 0.2s;
+    }
+
+    .btn:hover { opacity: 0.9; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .disclaimer {
+      font-size: 11px;
+      color: rgba(255,255,255,0.25);
+      text-align: center;
+      margin-top: 20px;
+      line-height: 1.5;
+    }
+
+    /* Success state */
+    .success {
+      display: none;
+      text-align: center;
+      padding: 24px 0;
+    }
+
+    .success .check {
+      width: 56px;
+      height: 56px;
+      background: rgba(201,168,76,0.1);
+      border: 2px solid #C9A84C;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 24px;
+    }
+
+    .success h2 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .success p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .success a {
+      display: inline-block;
+      background: #C9A84C;
+      color: #0A0A1A;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 3px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Error message */
+    .error-msg {
+      display: none;
+      background: rgba(220,53,69,0.1);
+      border: 1px solid rgba(220,53,69,0.4);
+      color: #ff6b7a;
+      font-size: 13px;
+      padding: 12px 16px;
+      border-radius: 3px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 480px) {
+      .card { padding: 36px 24px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div id="form-section">
+      <div class="badge">Free Community</div>
+      <h1>Build wealth like it's<br /><em>infrastructure.</em></h1>
+      <p class="sub">Join 1787 Wealth Academy — free access to credit strategy, entity protection, and generational wealth frameworks.</p>
+
+      <form id="intake-form" novalidate>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="phone">Phone <span style="font-weight:400;text-transform:none;letter-spacing:0;">(optional)</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" autocomplete="tel" />
+        </div>
+        <button type="submit" class="btn" id="submit-btn">Join Free — Get Access Now</button>
+        <div class="error-msg" id="error-msg">Something went wrong. Please try again.</div>
+      </form>
+
+      <p class="disclaimer">No spam. No credit card. Unsubscribe anytime.<br />By joining you agree to receive emails from 1787 Wealth Academy.</p>
+    </div>
+
+    <div class="success" id="success-section">
+      <div class="check">✓</div>
+      <h2>You're in.</h2>
+      <p>Check your inbox for a welcome email with next steps.<br />Your free access to 1787 Wealth Academy is ready.</p>
+      <a href="https://www.skool.com/1787-wealth-academy" target="_blank" rel="noopener">Go to the Community →</a>
+    </div>
+  </div>
+
+  <script>
+    const CRM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzXkmbuAJfsNSGyv7Z0TC5iV09X2UfyNwraFQ5uEhZlO4ttRFDXxh6vSXph5fsz-eH9/exec';
+    const WEBHOOK_SECRET = '1787_launch_secret_2026';
+
+    document.getElementById('intake-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+
+      const btn   = document.getElementById('submit-btn');
+      const errEl = document.getElementById('error-msg');
+      errEl.style.display = 'none';
+
+      const name  = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+
+      if (!name || !email) return;
+
+      btn.disabled = true;
+      btn.textContent = 'Submitting…';
+
+      try {
+        const res = await fetch(CRM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            action: 'subscribe',
+            secret: WEBHOOK_SECRET,
+            name,
+            email,
+            phone
+          })
+        });
+
+        const data = await res.json();
+
+        if (data.status === 'subscribed' || data.status === 'already_subscribed') {
+          // Fire Meta Pixel CompleteRegistration event
+          if (typeof fbq !== 'undefined') {
+            fbq('track', 'CompleteRegistration', {
+              content_name: '1787 Wealth Academy Join',
+              status: true
+            });
+          }
+          // Show success
+          document.getElementById('form-section').style.display = 'none';
+          document.getElementById('success-section').style.display = 'block';
+        } else {
+          throw new Error(data.error || 'Unknown error');
+        }
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = 'Join Free — Get Access Now';
+        errEl.style.display = 'block';
+        errEl.textContent = 'Something went wrong. Please try again or email theconduit135@gmail.com.';
+      }
+    });
+  </script>
+</body>
+</html>
